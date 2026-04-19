@@ -1,4 +1,4 @@
-# Helmet-Detection-using-CNN-Transfer-Learning-VGG16-
+# helmet-detection-vgg16-signal-vs-noise
 Helmet detection using CNN + VGG16 transfer learning. Focus on confusion matrix analysis, precision tuning, and minimizing false positives in safety-critical scenarios. Addresses real-world challenges like lighting, occlusion, and camera angle variability.
 
 ## Real-World Challenges
